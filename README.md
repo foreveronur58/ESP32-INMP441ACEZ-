@@ -24,6 +24,9 @@ I2S MEMS microphone, powered over USB-B. Designed in KiCad.
   (0.3 mm to stay within JLCPCB's minimum drill size).
 - Net classes configured for JLCPCB's standard 2-layer capabilities
 
+  ![Ekran görüntüsü](Kicad/PCB Front.jpg)
+  ![Ekran görüntüsü](Kicad/PCB Back.jpg)
+
 ## Status
 - [x] Schematic
 - [x] PCB placement and routing
